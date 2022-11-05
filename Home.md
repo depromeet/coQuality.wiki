@@ -1,1 +1,3 @@
-Welcome to the coQuality wiki!
+### co-quality (코컬리티)
+> 코컬리티 백엔드 개발자들의 기술 개발 내용을 담은 위키예요!
+
